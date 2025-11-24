@@ -5,6 +5,22 @@
   --foreground: #171717;
 }
 
+.background-pattern {
+  background-image: url("/bg.png");
+}
+
+.background-blue {
+  background-image: url("/blue.webp");
+}
+
+.text-primary {
+  color: #0000ff;
+}
+
+.bg-primary {
+  background-color: #0000ff;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
